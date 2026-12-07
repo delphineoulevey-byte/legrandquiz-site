@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["78H8AQCF2U.ch.legrandquiz.app"],
+        "components": [{ "/": "/duel", "comment": "Liens de duel: https://legrandquiz.ch/duel?j=…&g=…" }]
+      }
+    ]
+  }
+}
